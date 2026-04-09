@@ -1,0 +1,27 @@
+Teorie na závěr: 
+1. Vysvětlete rozdíl mezi metodou POST a GET. 
+1. Metoda GET
+Umístění dat: Data jsou odesílána jako součást URL adresy (za otazníkem, např. stranka.php?jmeno=Jan&vek=25).
+Viditelnost: Data jsou viditelná v adresním řádku prohlížeče, v historii, v záložkách i v logách serveru.
+Bezpečnost: Nízká. Nikdy nepoužívejte pro citlivá data (hesla, osobní údaje, čísla karet).
+Omezení: URL má omezenou délku (doporučuje se max. 2000 znaků).
+Použití: Slouží k získání/čtení dat ze serveru (vyhledávání, filtrování, zobrazení stránky).
+Vlastnosti: Lze je záložkovat (bookmark), sdílet a znovu odeslat (refresh) bez varování. 
+phpFashion
+phpFashion
+ +3
+2. Metoda POST
+Umístění dat: Data jsou odesílána v těle (body) HTTP požadavku, nikoliv v URL.
+Viditelnost: Data nejsou viditelná v URL ani v historii prohlížeče.
+Bezpečnost: Vyšší (zejména při použití HTTPS). Vhodné pro citlivá data.
+Omezení: Teoreticky neomezené množství dat (nastavitelné na serveru).
+Použití: Slouží ke změně dat na serveru (odeslání formuláře, registrace, nahrávání souborů).
+Vlastnosti: Nelze je záložkovat. Při pokusu o obnovení stránky (refresh) prohlížeč obvykle varuje, že data budou odeslána znovu.
+2. Jaké znáte jednotky v CSS (alespoň 5)? 
+background color 
+justify content
+display flex
+margin
+padding
+3. Co dělá příznak defer u načítaní scriptu v HTML? Napište i ukázkový kód.
+Příznak (atribut) defer u HTML tagu <script> slouží k odloženému spuštění JavaScriptu. 
